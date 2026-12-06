@@ -365,7 +365,7 @@
     "name": "ChamberiAjedrez",
     "perf": {
       "rating": 2647,
-      "rd": 156,
+      "rd": 157,
       "prog": 26,
       "games": 170,
       "prov": true
@@ -581,15 +581,17 @@
   {
     "name": "Cloudia-Chess",
     "perf": {
-      "rating": 2611,
+      "rating": 2613,
       "rd": 113,
-      "prog": 31,
-      "games": 40,
+      "prog": 30,
+      "games": 41,
       "prov": true
     },
     "rank_info": {
-      "peak_rating": 2611,
-      "last_played": 1796507623
+      "delta_rating": 2,
+      "delta_games": 1,
+      "peak_rating": 2613,
+      "last_played": 1796593968
     }
   },
   {
@@ -648,16 +650,18 @@
   {
     "name": "croco_little_bot",
     "perf": {
-      "rating": 1489,
-      "rd": 76,
-      "prog": 87,
-      "games": 122
+      "rating": 1505,
+      "rd": 73,
+      "prog": 73,
+      "games": 125
     },
     "rank_info": {
       "rank": 15,
+      "delta_rating": 16,
+      "delta_games": 3,
       "peak_rank": 15,
-      "peak_rating": 1489,
-      "last_played": 1796315638
+      "peak_rating": 1505,
+      "last_played": 1796593968
     }
   },
   {
@@ -770,16 +774,18 @@
   {
     "name": "EdwardKillick",
     "perf": {
-      "rating": 1515,
-      "rd": 80,
-      "prog": -57,
-      "games": 111
+      "rating": 1513,
+      "rd": 79,
+      "prog": -55,
+      "games": 112
     },
     "rank_info": {
       "rank": 14,
+      "delta_rating": -2,
+      "delta_games": 1,
       "peak_rank": 14,
       "peak_rating": 1515,
-      "last_played": 1796081049
+      "last_played": 1796593968
     }
   },
   {
@@ -1131,8 +1137,6 @@
       "prov": true
     },
     "rank_info": {
-      "delta_rating": 52,
-      "delta_games": 2,
       "peak_rating": 2178,
       "last_played": 1796563786
     }
