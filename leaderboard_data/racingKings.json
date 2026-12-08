@@ -201,7 +201,6 @@
       "games": 125
     },
     "rank_info": {
-      "delta_rank": 1,
       "peak_rating": 2251,
       "last_played": 1795464805
     }
@@ -242,7 +241,6 @@
     },
     "rank_info": {
       "rank": 15,
-      "delta_rank": 2,
       "peak_rank": 15,
       "peak_rating": 1161,
       "last_played": 1796593968
@@ -312,7 +310,6 @@
     },
     "rank_info": {
       "rank": 12,
-      "delta_rank": 2,
       "peak_rank": 12,
       "peak_rating": 2024,
       "last_played": 1796593968
@@ -361,17 +358,19 @@
   {
     "name": "colinbot",
     "perf": {
-      "rating": 2181,
-      "rd": 51,
-      "prog": -1,
-      "games": 870
+      "rating": 2155,
+      "rd": 50,
+      "prog": -25,
+      "games": 878
     },
     "rank_info": {
-      "rank": 10,
-      "delta_rank": 2,
+      "rank": 11,
+      "delta_rank": -1,
+      "delta_rating": -26,
+      "delta_games": 8,
       "peak_rank": 10,
       "peak_rating": 2181,
-      "last_played": 1796315638
+      "last_played": 1796754332
     }
   },
   {
@@ -396,7 +395,6 @@
     },
     "rank_info": {
       "rank": 2,
-      "delta_rank": 2,
       "peak_rank": 2,
       "peak_rating": 2210,
       "last_played": 1796563786
@@ -656,13 +654,14 @@
     "perf": {
       "rating": 1306,
       "rd": 122,
-      "prog": -68,
-      "games": 164,
+      "prog": -64,
+      "games": 165,
       "prov": true
     },
     "rank_info": {
-      "peak_rating": 1307,
-      "last_played": 1796656847
+      "delta_games": 1,
+      "peak_rating": 1306,
+      "last_played": 1796754332
     }
   },
   {
@@ -767,7 +766,6 @@
     },
     "rank_info": {
       "rank": 6,
-      "delta_rank": 2,
       "peak_rank": 6,
       "peak_rating": 2200,
       "last_played": 1796377247
@@ -789,17 +787,30 @@
   {
     "name": "JongsungKim",
     "perf": {
-      "rating": 1707,
-      "rd": 136,
-      "prog": 33,
-      "games": 14,
+      "rating": 1687,
+      "rd": 129,
+      "prog": 13,
+      "games": 18,
       "prov": true
     },
     "rank_info": {
-      "delta_rating": 33,
-      "delta_games": 3,
+      "delta_rating": -20,
+      "delta_games": 4,
       "peak_rating": 1707,
-      "last_played": 1796706053
+      "last_played": 1796754332
+    }
+  },
+  {
+    "name": "KizVariant",
+    "perf": {
+      "rating": 2410,
+      "rd": 354,
+      "games": 8,
+      "prov": true
+    },
+    "rank_info": {
+      "peak_rating": 2410,
+      "last_played": 1796754332
     }
   },
   {
@@ -878,7 +889,6 @@
     },
     "rank_info": {
       "rank": 8,
-      "delta_rank": 2,
       "peak_rank": 8,
       "peak_rating": 2193,
       "last_played": 1796410987
@@ -995,51 +1005,51 @@
     "perf": {
       "rating": 2209,
       "rd": 45,
-      "prog": 6,
-      "games": 408
+      "prog": 7,
+      "games": 410
     },
     "rank_info": {
-      "rank": 3,
-      "delta_rank": 4,
-      "delta_rating": 7,
-      "delta_games": 3,
+      "rank": 4,
+      "delta_rank": -1,
+      "delta_games": 2,
       "peak_rank": 3,
       "peak_rating": 2209,
-      "last_played": 1796706053
+      "last_played": 1796754332
     }
   },
   {
     "name": "MDBOT",
     "perf": {
-      "rating": 2209,
+      "rating": 2210,
       "rd": 45,
       "prog": 8,
-      "games": 456
+      "games": 460
     },
     "rank_info": {
-      "rank": 3,
-      "delta_rank": 3,
-      "delta_rating": 6,
-      "delta_games": 3,
-      "peak_rank": 3,
-      "peak_rating": 2209,
-      "last_played": 1796706053
+      "rank": 2,
+      "delta_rank": 1,
+      "delta_rating": 1,
+      "delta_games": 4,
+      "peak_rank": 2,
+      "peak_rating": 2210,
+      "last_played": 1796754332
     }
   },
   {
     "name": "MEGA-NOOB-BOT",
     "perf": {
-      "rating": 2217,
+      "rating": 2218,
       "rd": 45,
       "prog": 1,
-      "games": 1305
+      "games": 1318
     },
     "rank_info": {
       "rank": 1,
-      "delta_rank": 2,
+      "delta_rating": 1,
+      "delta_games": 13,
       "peak_rank": 1,
-      "peak_rating": 2217,
-      "last_played": 1796614192
+      "peak_rating": 2218,
+      "last_played": 1796754332
     }
   },
   {
@@ -1086,14 +1096,16 @@
   {
     "name": "MrCoachBot",
     "perf": {
-      "rating": 2210,
-      "rd": 185,
-      "games": 4,
+      "rating": 2265,
+      "rd": 137,
+      "games": 7,
       "prov": true
     },
     "rank_info": {
-      "peak_rating": 2210,
-      "last_played": 1796656847
+      "delta_rating": 55,
+      "delta_games": 3,
+      "peak_rating": 2265,
+      "last_played": 1796754332
     }
   },
   {
@@ -1287,17 +1299,15 @@
     "perf": {
       "rating": 1594,
       "rd": 55,
-      "prog": -18,
-      "games": 17997
+      "prog": -10,
+      "games": 17998
     },
     "rank_info": {
       "rank": 14,
-      "delta_rank": 2,
-      "delta_rating": -7,
       "delta_games": 1,
       "peak_rank": 14,
-      "peak_rating": 1601,
-      "last_played": 1796706053
+      "peak_rating": 1594,
+      "last_played": 1796754332
     }
   },
   {
@@ -1430,7 +1440,6 @@
     },
     "rank_info": {
       "rank": 7,
-      "delta_rank": 2,
       "peak_rank": 7,
       "peak_rating": 2201,
       "last_played": 1796410987
@@ -1465,17 +1474,18 @@
   {
     "name": "RaspFish",
     "perf": {
-      "rating": 2187,
+      "rating": 2188,
       "rd": 45,
       "prog": 1,
-      "games": 2204
+      "games": 2205
     },
     "rank_info": {
       "rank": 9,
-      "delta_rank": 2,
+      "delta_rating": 1,
+      "delta_games": 1,
       "peak_rank": 9,
-      "peak_rating": 2187,
-      "last_played": 1796563786
+      "peak_rating": 2188,
+      "last_played": 1796754332
     }
   },
   {
@@ -1539,9 +1549,9 @@
       "games": 61
     },
     "rank_info": {
-      "rank": 11,
-      "delta_rank": 2,
-      "peak_rank": 11,
+      "rank": 10,
+      "delta_rank": 1,
+      "peak_rank": 10,
       "peak_rating": 2164,
       "last_played": 1796219531
     }
@@ -1555,7 +1565,6 @@
       "games": 171
     },
     "rank_info": {
-      "delta_rank": 1,
       "peak_rating": 2251,
       "last_played": 1795464805
     }
@@ -1640,17 +1649,18 @@
   {
     "name": "StockfishLowDepth",
     "perf": {
-      "rating": 1979,
+      "rating": 1966,
       "rd": 53,
-      "prog": 16,
-      "games": 398
+      "prog": -1,
+      "games": 400
     },
     "rank_info": {
       "rank": 13,
-      "delta_rank": 2,
+      "delta_rating": -13,
+      "delta_games": 2,
       "peak_rank": 13,
       "peak_rating": 1979,
-      "last_played": 1795787688
+      "last_played": 1796754332
     }
   },
   {
@@ -1683,7 +1693,7 @@
     "name": "SuperGame5",
     "perf": {
       "rating": 2196,
-      "rd": 72,
+      "rd": 77,
       "prog": -42,
       "games": 126
     },
@@ -1827,7 +1837,7 @@
     "name": "VariantsBot",
     "perf": {
       "rating": 2703,
-      "rd": 176,
+      "rd": 177,
       "prog": -8,
       "games": 3173,
       "prov": true
