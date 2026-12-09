@@ -240,7 +240,8 @@
       "games": 296
     },
     "rank_info": {
-      "rank": 15,
+      "rank": 16,
+      "delta_rank": -1,
       "peak_rank": 15,
       "peak_rating": 1161,
       "last_played": 1796593968
@@ -255,7 +256,8 @@
       "games": 459
     },
     "rank_info": {
-      "rank": 5,
+      "rank": 6,
+      "delta_rank": -1,
       "peak_rank": 5,
       "peak_rating": 2206,
       "last_played": 1796593968
@@ -309,7 +311,8 @@
       "games": 431
     },
     "rank_info": {
-      "rank": 12,
+      "rank": 13,
+      "delta_rank": -1,
       "peak_rank": 12,
       "peak_rating": 2024,
       "last_played": 1796593968
@@ -358,16 +361,19 @@
   {
     "name": "colinbot",
     "perf": {
-      "rating": 2155,
-      "rd": 50,
-      "prog": -25,
-      "games": 878
+      "rating": 2158,
+      "rd": 49,
+      "prog": -23,
+      "games": 880
     },
     "rank_info": {
-      "rank": 11,
+      "rank": 12,
+      "delta_rank": -1,
+      "delta_rating": 3,
+      "delta_games": 2,
       "peak_rank": 11,
-      "peak_rating": 2155,
-      "last_played": 1796754332
+      "peak_rating": 2158,
+      "last_played": 1796849889
     }
   },
   {
@@ -391,7 +397,8 @@
       "games": 599
     },
     "rank_info": {
-      "rank": 2,
+      "rank": 3,
+      "delta_rank": -1,
       "peak_rank": 2,
       "peak_rating": 2210,
       "last_played": 1796563786
@@ -531,7 +538,7 @@
     "name": "FairyTailRegimeBot",
     "perf": {
       "rating": 2206,
-      "rd": 209,
+      "rd": 210,
       "games": 9,
       "prov": true
     },
@@ -761,7 +768,8 @@
       "games": 1094
     },
     "rank_info": {
-      "rank": 6,
+      "rank": 7,
+      "delta_rank": -1,
       "peak_rank": 6,
       "peak_rating": 2200,
       "last_played": 1796377247
@@ -783,15 +791,17 @@
   {
     "name": "JongsungKim",
     "perf": {
-      "rating": 1687,
-      "rd": 129,
-      "prog": 13,
-      "games": 18,
+      "rating": 1666,
+      "rd": 116,
+      "prog": -8,
+      "games": 20,
       "prov": true
     },
     "rank_info": {
+      "delta_rating": -21,
+      "delta_games": 2,
       "peak_rating": 1687,
-      "last_played": 1796754332
+      "last_played": 1796849889
     }
   },
   {
@@ -882,7 +892,8 @@
       "games": 133
     },
     "rank_info": {
-      "rank": 8,
+      "rank": 9,
+      "delta_rank": -1,
       "peak_rank": 8,
       "peak_rating": 2193,
       "last_played": 1796410987
@@ -997,46 +1008,53 @@
   {
     "name": "McDonalds1955",
     "perf": {
-      "rating": 2209,
+      "rating": 2210,
       "rd": 45,
-      "prog": 7,
-      "games": 410
+      "prog": 8,
+      "games": 413
     },
     "rank_info": {
-      "rank": 4,
-      "peak_rank": 4,
-      "peak_rating": 2209,
-      "last_played": 1796754332
+      "rank": 3,
+      "delta_rank": 1,
+      "delta_rating": 1,
+      "delta_games": 3,
+      "peak_rank": 3,
+      "peak_rating": 2210,
+      "last_played": 1796849889
     }
   },
   {
     "name": "MDBOT",
     "perf": {
-      "rating": 2210,
+      "rating": 2209,
       "rd": 45,
-      "prog": 8,
-      "games": 460
+      "games": 467
     },
     "rank_info": {
-      "rank": 2,
+      "rank": 5,
+      "delta_rank": -3,
+      "delta_rating": -1,
+      "delta_games": 7,
       "peak_rank": 2,
       "peak_rating": 2210,
-      "last_played": 1796754332
+      "last_played": 1796849889
     }
   },
   {
     "name": "MEGA-NOOB-BOT",
     "perf": {
-      "rating": 2218,
+      "rating": 2219,
       "rd": 45,
-      "prog": 1,
-      "games": 1318
+      "prog": -1,
+      "games": 1324
     },
     "rank_info": {
       "rank": 1,
+      "delta_rating": 1,
+      "delta_games": 6,
       "peak_rank": 1,
-      "peak_rating": 2218,
-      "last_played": 1796754332
+      "peak_rating": 2219,
+      "last_played": 1796849889
     }
   },
   {
@@ -1083,14 +1101,17 @@
   {
     "name": "MrCoachBot",
     "perf": {
-      "rating": 2265,
-      "rd": 137,
-      "games": 7,
-      "prov": true
+      "rating": 2215,
+      "rd": 103,
+      "games": 12
     },
     "rank_info": {
+      "rank": 2,
+      "delta_rank": -2,
+      "delta_rating": -50,
+      "delta_games": 5,
       "peak_rating": 2265,
-      "last_played": 1796754332
+      "last_played": 1796849889
     }
   },
   {
@@ -1124,7 +1145,7 @@
     "name": "newengine2022",
     "perf": {
       "rating": 2473,
-      "rd": 276,
+      "rd": 277,
       "prog": -68,
       "games": 18,
       "prov": true
@@ -1282,18 +1303,19 @@
   {
     "name": "OpeningsBot",
     "perf": {
-      "rating": 1589,
-      "rd": 54,
-      "prog": -21,
-      "games": 18000
+      "rating": 1593,
+      "rd": 53,
+      "prog": -25,
+      "games": 18004
     },
     "rank_info": {
-      "rank": 14,
-      "delta_rating": -5,
-      "delta_games": 2,
+      "rank": 15,
+      "delta_rank": -1,
+      "delta_rating": 4,
+      "delta_games": 4,
       "peak_rank": 14,
-      "peak_rating": 1594,
-      "last_played": 1796791618
+      "peak_rating": 1593,
+      "last_played": 1796849889
     }
   },
   {
@@ -1425,7 +1447,8 @@
       "games": 2225
     },
     "rank_info": {
-      "rank": 7,
+      "rank": 8,
+      "delta_rank": -1,
       "peak_rank": 7,
       "peak_rating": 2201,
       "last_played": 1796410987
@@ -1463,13 +1486,15 @@
       "rating": 2188,
       "rd": 45,
       "prog": 1,
-      "games": 2205
+      "games": 2206
     },
     "rank_info": {
-      "rank": 9,
+      "rank": 10,
+      "delta_rank": -1,
+      "delta_games": 1,
       "peak_rank": 9,
       "peak_rating": 2188,
-      "last_played": 1796754332
+      "last_played": 1796849889
     }
   },
   {
@@ -1533,7 +1558,8 @@
       "games": 61
     },
     "rank_info": {
-      "rank": 10,
+      "rank": 11,
+      "delta_rank": -1,
       "peak_rank": 10,
       "peak_rating": 2164,
       "last_played": 1796219531
@@ -1638,11 +1664,10 @@
       "games": 405
     },
     "rank_info": {
-      "rank": 13,
-      "delta_rating": -28,
-      "delta_games": 5,
+      "rank": 14,
+      "delta_rank": -1,
       "peak_rank": 13,
-      "peak_rating": 1966,
+      "peak_rating": 1938,
       "last_played": 1796791618
     }
   },
