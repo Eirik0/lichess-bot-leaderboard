@@ -120,6 +120,19 @@
     }
   },
   {
+    "name": "AnoshaBot",
+    "perf": {
+      "rating": 3000,
+      "rd": 500,
+      "games": 1,
+      "prov": true
+    },
+    "rank_info": {
+      "peak_rating": 3000,
+      "last_played": 1796898214
+    }
+  },
+  {
     "name": "Ar4Asd1-BOT",
     "perf": {
       "rating": 2197,
@@ -207,8 +220,6 @@
       "prov": true
     },
     "rank_info": {
-      "delta_rating": 70,
-      "delta_games": 3,
       "peak_rating": 1984,
       "last_played": 1796849889
     }
@@ -317,8 +328,9 @@
       "games": 389
     },
     "rank_info": {
-      "rank": 12,
-      "peak_rank": 12,
+      "rank": 11,
+      "delta_rank": 1,
+      "peak_rank": 11,
       "peak_rating": 1728,
       "last_played": 1796410987
     }
@@ -506,8 +518,9 @@
       "games": 32
     },
     "rank_info": {
-      "rank": 4,
-      "peak_rank": 4,
+      "rank": 3,
+      "delta_rank": 1,
+      "peak_rank": 3,
       "peak_rating": 2449,
       "last_played": 1796141023
     }
@@ -530,13 +543,14 @@
     "name": "ChronicGambler",
     "perf": {
       "rating": 2287,
-      "rd": 78,
+      "rd": 79,
       "prog": -113,
       "games": 36
     },
     "rank_info": {
-      "rank": 5,
-      "peak_rank": 5,
+      "rank": 4,
+      "delta_rank": 1,
+      "peak_rank": 4,
       "peak_rating": 2287,
       "last_played": 1796377247
     }
@@ -585,13 +599,13 @@
     "name": "Cloudia-Chess",
     "perf": {
       "rating": 2470,
-      "rd": 109,
+      "rd": 110,
       "prog": -129,
-      "games": 44
+      "games": 44,
+      "prov": true
     },
     "rank_info": {
-      "rank": 3,
-      "peak_rank": 3,
+      "delta_rank": 3,
       "peak_rating": 2470,
       "last_played": 1796754332
     }
@@ -646,9 +660,7 @@
       "prov": true
     },
     "rank_info": {
-      "delta_rating": -81,
-      "delta_games": 1,
-      "peak_rating": 1936,
+      "peak_rating": 1855,
       "last_played": 1796849889
     }
   },
@@ -656,15 +668,17 @@
     "name": "croco_little_bot",
     "perf": {
       "rating": 1491,
-      "rd": 72,
-      "prog": 47,
-      "games": 127
+      "rd": 73,
+      "prog": 25,
+      "games": 128
     },
     "rank_info": {
-      "rank": 16,
-      "peak_rank": 16,
+      "rank": 14,
+      "delta_rank": 2,
+      "delta_games": 1,
+      "peak_rank": 14,
       "peak_rating": 1491,
-      "last_played": 1796706053
+      "last_played": 1796898214
     }
   },
   {
@@ -783,11 +797,10 @@
       "games": 114
     },
     "rank_info": {
-      "rank": 15,
-      "delta_rating": -5,
-      "delta_games": 1,
-      "peak_rank": 15,
-      "peak_rating": 1501,
+      "rank": 13,
+      "delta_rank": 2,
+      "peak_rank": 13,
+      "peak_rating": 1496,
       "last_played": 1796849889
     }
   },
@@ -881,8 +894,9 @@
       "games": 29
     },
     "rank_info": {
-      "rank": 11,
-      "peak_rank": 11,
+      "rank": 10,
+      "delta_rank": 1,
+      "peak_rank": 10,
       "peak_rating": 1755,
       "last_played": 1796791618
     }
@@ -890,19 +904,19 @@
   {
     "name": "GarboBot",
     "perf": {
-      "rating": 1983,
-      "rd": 67,
-      "prog": 71,
-      "games": 750
+      "rating": 1974,
+      "rd": 66,
+      "prog": 67,
+      "games": 751
     },
     "rank_info": {
-      "rank": 9,
+      "rank": 8,
       "delta_rank": 1,
-      "delta_rating": 54,
-      "delta_games": 3,
-      "peak_rank": 9,
+      "delta_rating": -9,
+      "delta_games": 1,
+      "peak_rank": 8,
       "peak_rating": 1983,
-      "last_played": 1796849889
+      "last_played": 1796898214
     }
   },
   {
@@ -1228,7 +1242,7 @@
     "name": "kybot",
     "perf": {
       "rating": 2025,
-      "rd": 439,
+      "rd": 440,
       "games": 1,
       "prov": true
     },
@@ -1430,7 +1444,7 @@
     "name": "maia3-79m_1200",
     "perf": {
       "rating": 1686,
-      "rd": 187,
+      "rd": 188,
       "games": 9,
       "prov": true
     },
@@ -1461,8 +1475,8 @@
       "games": 27
     },
     "rank_info": {
-      "rank": 10,
-      "delta_rank": -1,
+      "rank": 9,
+      "delta_rank": 1,
       "peak_rank": 9,
       "peak_rating": 1947,
       "last_played": 1795852112
@@ -1491,8 +1505,9 @@
       "games": 54
     },
     "rank_info": {
-      "rank": 8,
-      "peak_rank": 8,
+      "rank": 7,
+      "delta_rank": 1,
+      "peak_rank": 7,
       "peak_rating": 1991,
       "last_played": 1795884794
     }
@@ -1540,13 +1555,12 @@
     "name": "maia3-79m_800",
     "perf": {
       "rating": 1593,
-      "rd": 74,
+      "rd": 75,
       "prog": -23,
       "games": 63
     },
     "rank_info": {
-      "rank": 13,
-      "peak_rank": 13,
+      "delta_rank": 13,
       "peak_rating": 1593,
       "last_played": 1795652403
     }
@@ -1762,10 +1776,9 @@
       "games": 1222
     },
     "rank_info": {
-      "rank": 7,
-      "delta_rating": -24,
-      "delta_games": 2,
-      "peak_rank": 7,
+      "rank": 6,
+      "delta_rank": 1,
+      "peak_rank": 6,
       "peak_rating": 2246,
       "last_played": 1796849889
     }
@@ -1787,7 +1800,7 @@
     "name": "pawn_git",
     "perf": {
       "rating": 2739,
-      "rd": 65,
+      "rd": 66,
       "prog": -17,
       "games": 270
     },
@@ -1954,8 +1967,9 @@
       "games": 105
     },
     "rank_info": {
-      "rank": 14,
-      "peak_rank": 14,
+      "rank": 12,
+      "delta_rank": 2,
+      "peak_rank": 12,
       "peak_rating": 1570,
       "last_played": 1796507623
     }
@@ -2089,8 +2103,9 @@
       "games": 124
     },
     "rank_info": {
-      "rank": 6,
-      "peak_rank": 6,
+      "rank": 5,
+      "delta_rank": 1,
+      "peak_rank": 5,
       "peak_rating": 2270,
       "last_played": 1796141023
     }
