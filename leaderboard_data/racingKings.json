@@ -255,7 +255,6 @@
     },
     "rank_info": {
       "rank": 6,
-      "delta_games": 1,
       "peak_rank": 6,
       "peak_rating": 2206,
       "last_played": 1796898214
@@ -358,16 +357,18 @@
   {
     "name": "colinbot",
     "perf": {
-      "rating": 2158,
+      "rating": 2159,
       "rd": 49,
-      "prog": -23,
-      "games": 880
+      "prog": -22,
+      "games": 881
     },
     "rank_info": {
       "rank": 12,
+      "delta_rating": 1,
+      "delta_games": 1,
       "peak_rank": 12,
-      "peak_rating": 2158,
-      "last_played": 1796849889
+      "peak_rating": 2159,
+      "last_played": 1796968337
     }
   },
   {
@@ -530,14 +531,17 @@
   {
     "name": "FairyTailRegimeBot",
     "perf": {
-      "rating": 2206,
-      "rd": 210,
-      "games": 9,
+      "rating": 2215,
+      "rd": 146,
+      "prog": 4,
+      "games": 12,
       "prov": true
     },
     "rank_info": {
-      "peak_rating": 2206,
-      "last_played": 1756045455
+      "delta_rating": 9,
+      "delta_games": 3,
+      "peak_rating": 2215,
+      "last_played": 1796968337
     }
   },
   {
@@ -783,17 +787,17 @@
   {
     "name": "JongsungKim",
     "perf": {
-      "rating": 1659,
+      "rating": 1657,
       "rd": 114,
-      "prog": -15,
-      "games": 22,
+      "prog": -12,
+      "games": 23,
       "prov": true
     },
     "rank_info": {
-      "delta_rating": -7,
-      "delta_games": 2,
-      "peak_rating": 1666,
-      "last_played": 1796898214
+      "delta_rating": -2,
+      "delta_games": 1,
+      "peak_rating": 1659,
+      "last_played": 1796968337
     }
   },
   {
@@ -885,8 +889,7 @@
     },
     "rank_info": {
       "rank": 10,
-      "delta_rank": -1,
-      "peak_rank": 9,
+      "peak_rank": 10,
       "peak_rating": 2193,
       "last_played": 1796410987
     }
@@ -1003,13 +1006,14 @@
       "rating": 2210,
       "rd": 45,
       "prog": 8,
-      "games": 413
+      "games": 416
     },
     "rank_info": {
       "rank": 3,
+      "delta_games": 3,
       "peak_rank": 3,
       "peak_rating": 2210,
-      "last_played": 1796849889
+      "last_played": 1796968337
     }
   },
   {
@@ -1017,13 +1021,14 @@
     "perf": {
       "rating": 2209,
       "rd": 45,
-      "games": 467
+      "games": 473
     },
     "rank_info": {
       "rank": 5,
+      "delta_games": 6,
       "peak_rank": 5,
       "peak_rating": 2209,
-      "last_played": 1796849889
+      "last_played": 1796968337
     }
   },
   {
@@ -1031,17 +1036,16 @@
     "perf": {
       "rating": 2214,
       "rd": 45,
-      "prog": -7,
-      "games": 1328
+      "prog": -4,
+      "games": 1330
     },
     "rank_info": {
-      "rank": 2,
-      "delta_rank": -1,
-      "delta_rating": -5,
-      "delta_games": 4,
+      "rank": 1,
+      "delta_rank": 1,
+      "delta_games": 2,
       "peak_rank": 1,
-      "peak_rating": 2219,
-      "last_played": 1796898214
+      "peak_rating": 2214,
+      "last_played": 1796968337
     }
   },
   {
@@ -1088,17 +1092,18 @@
   {
     "name": "MrCoachBot",
     "perf": {
-      "rating": 2215,
-      "rd": 99,
-      "games": 13
+      "rating": 2214,
+      "rd": 92,
+      "prog": -1,
+      "games": 15
     },
     "rank_info": {
       "rank": 1,
-      "delta_rank": 1,
-      "delta_games": 1,
+      "delta_rating": -1,
+      "delta_games": 2,
       "peak_rank": 1,
       "peak_rating": 2215,
-      "last_played": 1796898214
+      "last_played": 1796968337
     }
   },
   {
@@ -1359,7 +1364,7 @@
     "name": "puisne",
     "perf": {
       "rating": 1762,
-      "rd": 86,
+      "rd": 87,
       "prog": 23,
       "games": 102
     },
@@ -1473,9 +1478,6 @@
     },
     "rank_info": {
       "rank": 8,
-      "delta_rank": 2,
-      "delta_rating": 7,
-      "delta_games": 1,
       "peak_rank": 8,
       "peak_rating": 2195,
       "last_played": 1796898214
@@ -1642,7 +1644,7 @@
     "name": "StockfishLowDepth",
     "perf": {
       "rating": 1938,
-      "rd": 51,
+      "rd": 52,
       "prog": -34,
       "games": 405
     },
@@ -1867,7 +1869,7 @@
     "name": "Viet-AI",
     "perf": {
       "rating": 2600,
-      "rd": 258,
+      "rd": 263,
       "prog": 16,
       "games": 33,
       "prov": true
