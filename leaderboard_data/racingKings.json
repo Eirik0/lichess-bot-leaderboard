@@ -240,8 +240,9 @@
       "games": 314
     },
     "rank_info": {
-      "rank": 19,
-      "peak_rank": 19,
+      "rank": 18,
+      "delta_rank": 1,
+      "peak_rank": 18,
       "peak_rating": 1215,
       "last_played": 1797257019
     }
@@ -302,16 +303,19 @@
   {
     "name": "chess_set_manager",
     "perf": {
-      "rating": 1990,
+      "rating": 1987,
       "rd": 45,
       "prog": -3,
-      "games": 458
+      "games": 459
     },
     "rank_info": {
-      "rank": 14,
-      "peak_rank": 14,
+      "rank": 13,
+      "delta_rank": 1,
+      "delta_rating": -3,
+      "delta_games": 1,
+      "peak_rank": 13,
       "peak_rating": 1990,
-      "last_played": 1797512641
+      "last_played": 1797597914
     }
   },
   {
@@ -363,8 +367,9 @@
       "games": 885
     },
     "rank_info": {
-      "rank": 13,
-      "peak_rank": 13,
+      "rank": 12,
+      "delta_rank": 1,
+      "peak_rank": 12,
       "peak_rating": 2162,
       "last_played": 1797205640
     }
@@ -532,13 +537,14 @@
       "rating": 2224,
       "rd": 45,
       "prog": 1,
-      "games": 186
+      "games": 187
     },
     "rank_info": {
       "rank": 3,
+      "delta_games": 1,
       "peak_rank": 3,
       "peak_rating": 2224,
-      "last_played": 1797534007
+      "last_played": 1797597914
     }
   },
   {
@@ -762,8 +768,7 @@
       "games": 1094
     },
     "rank_info": {
-      "rank": 9,
-      "peak_rank": 9,
+      "delta_rank": 9,
       "peak_rating": 2200,
       "last_played": 1796377247
     }
@@ -784,16 +789,19 @@
   {
     "name": "JongsungKim",
     "perf": {
-      "rating": 1595,
-      "rd": 95,
-      "prog": -67,
-      "games": 32
+      "rating": 1593,
+      "rd": 94,
+      "prog": -64,
+      "games": 34
     },
     "rank_info": {
-      "rank": 18,
-      "peak_rank": 18,
-      "peak_rating": 1619,
-      "last_played": 1797512641
+      "rank": 17,
+      "delta_rank": 1,
+      "delta_rating": -2,
+      "delta_games": 2,
+      "peak_rank": 17,
+      "peak_rating": 1595,
+      "last_played": 1797597914
     }
   },
   {
@@ -884,8 +892,9 @@
       "games": 134
     },
     "rank_info": {
-      "rank": 12,
-      "peak_rank": 12,
+      "rank": 11,
+      "delta_rank": 1,
+      "peak_rank": 11,
       "peak_rating": 2194,
       "last_played": 1797333974
     }
@@ -973,7 +982,7 @@
     "name": "Martuni",
     "perf": {
       "rating": 1350,
-      "rd": 61,
+      "rd": 62,
       "prog": 6,
       "games": 212
     },
@@ -1029,16 +1038,18 @@
   {
     "name": "MEGA-NOOB-BOT",
     "perf": {
-      "rating": 2227,
+      "rating": 2230,
       "rd": 45,
-      "prog": 5,
-      "games": 1370
+      "prog": 4,
+      "games": 1374
     },
     "rank_info": {
       "rank": 2,
+      "delta_rating": 3,
+      "delta_games": 4,
       "peak_rank": 2,
-      "peak_rating": 2227,
-      "last_played": 1797512641
+      "peak_rating": 2230,
+      "last_played": 1797597914
     }
   },
   {
@@ -1286,16 +1297,19 @@
   {
     "name": "OpeningsBot",
     "perf": {
-      "rating": 1602,
+      "rating": 1601,
       "rd": 54,
-      "prog": 8,
-      "games": 18008
+      "prog": 7,
+      "games": 18009
     },
     "rank_info": {
-      "rank": 17,
-      "peak_rank": 17,
+      "rank": 16,
+      "delta_rank": 1,
+      "delta_rating": -1,
+      "delta_games": 1,
+      "peak_rank": 16,
       "peak_rating": 1602,
-      "last_played": 1797512641
+      "last_played": 1797597914
     }
   },
   {
@@ -1360,8 +1374,9 @@
       "games": 103
     },
     "rank_info": {
-      "rank": 16,
-      "peak_rank": 16,
+      "rank": 15,
+      "delta_rank": 1,
+      "peak_rank": 15,
       "peak_rating": 1754,
       "last_played": 1797400612
     }
@@ -1429,8 +1444,9 @@
       "games": 2225
     },
     "rank_info": {
-      "rank": 11,
-      "peak_rank": 11,
+      "rank": 10,
+      "delta_rank": 1,
+      "peak_rank": 10,
       "peak_rating": 2201,
       "last_played": 1796410987
     }
@@ -1470,8 +1486,9 @@
       "games": 2210
     },
     "rank_info": {
-      "rank": 10,
-      "peak_rank": 10,
+      "rank": 9,
+      "delta_rank": 1,
+      "peak_rank": 9,
       "peak_rating": 2197,
       "last_played": 1797257019
     }
@@ -1653,8 +1670,9 @@
       "games": 406
     },
     "rank_info": {
-      "rank": 15,
-      "peak_rank": 15,
+      "rank": 14,
+      "delta_rank": 1,
+      "peak_rank": 14,
       "peak_rating": 1938,
       "last_played": 1797086848
     }
@@ -1981,14 +1999,16 @@
   {
     "name": "yumei_1",
     "perf": {
-      "rating": 2197,
-      "rd": 224,
-      "games": 3,
+      "rating": 2205,
+      "rd": 189,
+      "games": 4,
       "prov": true
     },
     "rank_info": {
-      "peak_rating": 2197,
-      "last_played": 1797550689
+      "delta_rating": 8,
+      "delta_games": 1,
+      "peak_rating": 2205,
+      "last_played": 1797597914
     }
   },
   {
