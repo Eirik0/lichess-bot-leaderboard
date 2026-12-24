@@ -241,7 +241,6 @@
     },
     "rank_info": {
       "rank": 17,
-      "delta_rank": 1,
       "peak_rank": 17,
       "peak_rating": 1281,
       "last_played": 1797777157
@@ -255,7 +254,6 @@
       "games": 460
     },
     "rank_info": {
-      "delta_rank": 7,
       "peak_rating": 2206,
       "last_played": 1796898214
     }
@@ -287,6 +285,20 @@
     }
   },
   {
+    "name": "CheckmateX1",
+    "perf": {
+      "rating": 2541,
+      "rd": 155,
+      "prog": -5,
+      "games": 16,
+      "prov": true
+    },
+    "rank_info": {
+      "peak_rating": 2541,
+      "last_played": 1798152890
+    }
+  },
+  {
     "name": "CherryFish_Bot",
     "perf": {
       "rating": 2200,
@@ -309,9 +321,6 @@
     },
     "rank_info": {
       "rank": 12,
-      "delta_rank": 1,
-      "delta_rating": 2,
-      "delta_games": 2,
       "peak_rank": 12,
       "peak_rating": 1987,
       "last_played": 1798132553
@@ -360,17 +369,18 @@
   {
     "name": "colinbot",
     "perf": {
-      "rating": 2168,
+      "rating": 2169,
       "rd": 49,
       "prog": 8,
-      "games": 893
+      "games": 894
     },
     "rank_info": {
       "rank": 11,
-      "delta_rank": 1,
+      "delta_rating": 1,
+      "delta_games": 1,
       "peak_rank": 11,
-      "peak_rating": 2168,
-      "last_played": 1797921798
+      "peak_rating": 2169,
+      "last_played": 1798152890
     }
   },
   {
@@ -541,10 +551,8 @@
     },
     "rank_info": {
       "rank": 4,
-      "delta_rating": -1,
-      "delta_games": 2,
       "peak_rank": 4,
-      "peak_rating": 2216,
+      "peak_rating": 2215,
       "last_played": 1798132553
     }
   },
@@ -822,7 +830,6 @@
     },
     "rank_info": {
       "rank": 16,
-      "delta_rank": 1,
       "peak_rank": 16,
       "peak_rating": 1597,
       "last_played": 1798052372
@@ -917,7 +924,6 @@
     },
     "rank_info": {
       "rank": 10,
-      "delta_rank": 1,
       "peak_rank": 10,
       "peak_rating": 2194,
       "last_played": 1797333974
@@ -1032,17 +1038,17 @@
   {
     "name": "McDonalds1955",
     "perf": {
-      "rating": 2210,
+      "rating": 2209,
       "rd": 45,
-      "prog": -1,
-      "games": 454
+      "games": 468
     },
     "rank_info": {
       "rank": 6,
-      "delta_games": 5,
+      "delta_rating": -1,
+      "delta_games": 14,
       "peak_rank": 6,
       "peak_rating": 2210,
-      "last_played": 1798132553
+      "last_played": 1798152890
     }
   },
   {
@@ -1050,17 +1056,15 @@
     "perf": {
       "rating": 2198,
       "rd": 45,
-      "prog": 1,
-      "games": 545
+      "prog": 2,
+      "games": 548
     },
     "rank_info": {
       "rank": 9,
-      "delta_rank": 1,
-      "delta_rating": 1,
-      "delta_games": 1,
+      "delta_games": 3,
       "peak_rank": 9,
       "peak_rating": 2198,
-      "last_played": 1798132553
+      "last_played": 1798152890
     }
   },
   {
@@ -1073,10 +1077,8 @@
     },
     "rank_info": {
       "rank": 2,
-      "delta_rating": -2,
-      "delta_games": 2,
       "peak_rank": 2,
-      "peak_rating": 2249,
+      "peak_rating": 2247,
       "last_played": 1798132553
     }
   },
@@ -1131,10 +1133,8 @@
     },
     "rank_info": {
       "rank": 3,
-      "delta_rating": -1,
-      "delta_games": 3,
       "peak_rank": 3,
-      "peak_rating": 2217,
+      "peak_rating": 2216,
       "last_played": 1798132553
     }
   },
@@ -1334,7 +1334,6 @@
     },
     "rank_info": {
       "rank": 15,
-      "delta_rank": 1,
       "peak_rank": 15,
       "peak_rating": 1609,
       "last_played": 1797620066
@@ -1397,13 +1396,12 @@
     "name": "puisne",
     "perf": {
       "rating": 1774,
-      "rd": 87,
+      "rd": 88,
       "prog": -81,
       "games": 106
     },
     "rank_info": {
       "rank": 14,
-      "delta_rank": 1,
       "peak_rank": 14,
       "peak_rating": 1774,
       "last_played": 1797754201
@@ -1512,7 +1510,6 @@
     },
     "rank_info": {
       "rank": 8,
-      "delta_rank": 1,
       "peak_rank": 8,
       "peak_rating": 2200,
       "last_played": 1797954770
@@ -1696,7 +1693,6 @@
     },
     "rank_info": {
       "rank": 13,
-      "delta_rank": 1,
       "peak_rank": 13,
       "peak_rating": 1938,
       "last_played": 1797086848
@@ -2024,19 +2020,18 @@
   {
     "name": "yumei_1",
     "perf": {
-      "rating": 2205,
-      "rd": 50,
-      "prog": 2,
-      "games": 50
+      "rating": 2206,
+      "rd": 45,
+      "prog": 1,
+      "games": 62
     },
     "rank_info": {
       "rank": 7,
-      "delta_rank": 1,
       "delta_rating": 1,
-      "delta_games": 9,
+      "delta_games": 12,
       "peak_rank": 7,
-      "peak_rating": 2205,
-      "last_played": 1798132553
+      "peak_rating": 2206,
+      "last_played": 1798152890
     }
   },
   {
