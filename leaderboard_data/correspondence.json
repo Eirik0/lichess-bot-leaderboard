@@ -242,7 +242,7 @@
     "name": "BertBot",
     "perf": {
       "rating": 1403,
-      "rd": 308,
+      "rd": 309,
       "games": 3,
       "prov": true
     },
@@ -633,7 +633,7 @@
     "name": "colinbot",
     "perf": {
       "rating": 2492,
-      "rd": 203,
+      "rd": 204,
       "prog": 61,
       "games": 48,
       "prov": true
@@ -674,13 +674,12 @@
     "name": "croco_little_bot",
     "perf": {
       "rating": 1491,
-      "rd": 77,
+      "rd": 78,
       "prog": 25,
       "games": 128
     },
     "rank_info": {
-      "rank": 16,
-      "peak_rank": 16,
+      "delta_rank": 16,
       "peak_rating": 1491,
       "last_played": 1796898214
     }
@@ -906,16 +905,19 @@
   {
     "name": "GarboBot",
     "perf": {
-      "rating": 1993,
+      "rating": 1982,
       "rd": 65,
-      "prog": 69,
-      "games": 757
+      "prog": 53,
+      "games": 758
     },
     "rank_info": {
-      "rank": 9,
+      "rank": 11,
+      "delta_rank": -2,
+      "delta_rating": -11,
+      "delta_games": 1,
       "peak_rank": 9,
       "peak_rating": 1993,
-      "last_played": 1797954770
+      "last_played": 1798132553
     }
   },
   {
@@ -1502,8 +1504,9 @@
       "games": 28
     },
     "rank_info": {
-      "rank": 11,
-      "peak_rank": 11,
+      "rank": 10,
+      "delta_rank": 1,
+      "peak_rank": 10,
       "peak_rating": 1985,
       "last_played": 1797715084
     }
@@ -1842,8 +1845,6 @@
     },
     "rank_info": {
       "rank": 1,
-      "delta_rating": 3,
-      "delta_games": 1,
       "peak_rank": 1,
       "peak_rating": 2716,
       "last_played": 1798102303
@@ -2449,6 +2450,19 @@
     "rank_info": {
       "peak_rating": 1857,
       "last_played": 1767709585
+    }
+  },
+  {
+    "name": "thousandatom",
+    "perf": {
+      "rating": 1692,
+      "rd": 351,
+      "games": 1,
+      "prov": true
+    },
+    "rank_info": {
+      "peak_rating": 1692,
+      "last_played": 1798132553
     }
   },
   {
