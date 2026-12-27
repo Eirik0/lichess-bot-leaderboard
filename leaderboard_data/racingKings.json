@@ -39,6 +39,19 @@
     }
   },
   {
+    "name": "AllieTheChessBot",
+    "perf": {
+      "rating": 1402,
+      "rd": 129,
+      "games": 8,
+      "prov": true
+    },
+    "rank_info": {
+      "peak_rating": 1402,
+      "last_played": 1798397545
+    }
+  },
+  {
     "name": "Ar4Asd1-BOT",
     "perf": {
       "rating": 1491,
@@ -287,14 +300,16 @@
   {
     "name": "CheckmateV2",
     "perf": {
-      "rating": 2159,
-      "rd": 173,
-      "games": 5,
+      "rating": 2169,
+      "rd": 155,
+      "games": 6,
       "prov": true
     },
     "rank_info": {
-      "peak_rating": 2159,
-      "last_played": 1798290140
+      "delta_rating": 10,
+      "delta_games": 1,
+      "peak_rating": 2169,
+      "last_played": 1798397545
     }
   },
   {
@@ -562,11 +577,8 @@
     },
     "rank_info": {
       "rank": 4,
-      "delta_rank": -1,
-      "delta_rating": -1,
-      "delta_games": 1,
-      "peak_rank": 3,
-      "peak_rating": 2216,
+      "peak_rank": 4,
+      "peak_rating": 2215,
       "last_played": 1798377376
     }
   },
@@ -838,14 +850,12 @@
     "name": "JongsungKim",
     "perf": {
       "rating": 1602,
-      "rd": 78,
+      "rd": 79,
       "prog": 32,
       "games": 46
     },
     "rank_info": {
       "rank": 15,
-      "delta_rating": 20,
-      "delta_games": 1,
       "peak_rank": 15,
       "peak_rating": 1602,
       "last_played": 1798377376
@@ -1054,17 +1064,19 @@
   {
     "name": "McDonalds1955",
     "perf": {
-      "rating": 2211,
+      "rating": 2210,
       "rd": 45,
-      "prog": -1,
-      "games": 484
+      "prog": -2,
+      "games": 485
     },
     "rank_info": {
-      "rank": 6,
+      "rank": 7,
+      "delta_rank": -1,
+      "delta_rating": -1,
       "delta_games": 1,
       "peak_rank": 6,
       "peak_rating": 2211,
-      "last_played": 1798377376
+      "last_played": 1798397545
     }
   },
   {
@@ -1076,9 +1088,6 @@
     },
     "rank_info": {
       "rank": 8,
-      "delta_rank": 1,
-      "delta_rating": 2,
-      "delta_games": 6,
       "peak_rank": 8,
       "peak_rating": 2200,
       "last_played": 1798377376
@@ -1094,10 +1103,8 @@
     },
     "rank_info": {
       "rank": 2,
-      "delta_rating": -3,
-      "delta_games": 9,
       "peak_rank": 2,
-      "peak_rating": 2248,
+      "peak_rating": 2245,
       "last_played": 1798377376
     }
   },
@@ -1152,7 +1159,6 @@
     },
     "rank_info": {
       "rank": 3,
-      "delta_games": 4,
       "peak_rank": 3,
       "peak_rating": 2216,
       "last_played": 1798377376
@@ -1347,18 +1353,18 @@
   {
     "name": "OpeningsBot",
     "perf": {
-      "rating": 1604,
-      "rd": 54,
-      "prog": 11,
-      "games": 18014
+      "rating": 1615,
+      "rd": 53,
+      "prog": 22,
+      "games": 18015
     },
     "rank_info": {
       "rank": 14,
-      "delta_rating": -8,
+      "delta_rating": 11,
       "delta_games": 1,
       "peak_rank": 14,
-      "peak_rating": 1612,
-      "last_played": 1798377376
+      "peak_rating": 1615,
+      "last_played": 1798397545
     }
   },
   {
@@ -1709,7 +1715,7 @@
     "name": "StockfishLowDepth",
     "perf": {
       "rating": 1938,
-      "rd": 59,
+      "rd": 60,
       "prog": -38,
       "games": 406
     },
@@ -1886,7 +1892,6 @@
       "prov": true
     },
     "rank_info": {
-      "delta_games": 1,
       "peak_rating": 1281,
       "last_played": 1798377376
     }
@@ -2048,9 +2053,6 @@
     },
     "rank_info": {
       "rank": 4,
-      "delta_rank": 1,
-      "delta_rating": 1,
-      "delta_games": 3,
       "peak_rank": 4,
       "peak_rating": 2215,
       "last_played": 1798377376
