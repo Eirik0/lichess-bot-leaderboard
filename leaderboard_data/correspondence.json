@@ -15,14 +15,16 @@
   {
     "name": "aegis-chess-engine",
     "perf": {
-      "rating": 3268,
-      "rd": 267,
-      "games": 2,
+      "rating": 3276,
+      "rd": 214,
+      "games": 3,
       "prov": true
     },
     "rank_info": {
-      "peak_rating": 3268,
-      "last_played": 1798228215
+      "delta_rating": 8,
+      "delta_games": 1,
+      "peak_rating": 3276,
+      "last_played": 1798377376
     }
   },
   {
@@ -227,7 +229,7 @@
     "name": "ben-bot",
     "perf": {
       "rating": 2139,
-      "rd": 87,
+      "rd": 88,
       "prog": 48,
       "games": 58
     },
@@ -255,15 +257,16 @@
     "name": "BlueMoonBot",
     "perf": {
       "rating": 3302,
-      "rd": 81,
-      "prog": -37,
-      "games": 67
+      "rd": 80,
+      "prog": -44,
+      "games": 68
     },
     "rank_info": {
       "rank": 1,
+      "delta_games": 1,
       "peak_rank": 1,
       "peak_rating": 3302,
-      "last_played": 1798228215
+      "last_played": 1798377376
     }
   },
   {
@@ -551,16 +554,18 @@
   {
     "name": "chmod-bot",
     "perf": {
-      "rating": 2289,
-      "rd": 105,
-      "prog": -22,
-      "games": 53
+      "rating": 2319,
+      "rd": 104,
+      "prog": -8,
+      "games": 54
     },
     "rank_info": {
       "rank": 4,
+      "delta_rating": 30,
+      "delta_games": 1,
       "peak_rank": 4,
-      "peak_rating": 2289,
-      "last_played": 1798243162
+      "peak_rating": 2319,
+      "last_played": 1798377376
     }
   },
   {
@@ -621,19 +626,19 @@
   {
     "name": "Cloudia-Chess",
     "perf": {
-      "rating": 2180,
-      "rd": 81,
-      "prog": -107,
-      "games": 68
+      "rating": 2192,
+      "rd": 79,
+      "prog": -103,
+      "games": 69
     },
     "rank_info": {
-      "rank": 8,
-      "delta_rank": -1,
-      "delta_rating": -56,
-      "delta_games": 5,
+      "rank": 7,
+      "delta_rank": 1,
+      "delta_rating": 12,
+      "delta_games": 1,
       "peak_rank": 7,
-      "peak_rating": 2236,
-      "last_played": 1798350301
+      "peak_rating": 2192,
+      "last_played": 1798377376
     }
   },
   {
@@ -694,7 +699,7 @@
     "name": "croco_little_bot",
     "perf": {
       "rating": 1491,
-      "rd": 78,
+      "rd": 79,
       "prog": 25,
       "games": 128
     },
@@ -720,7 +725,7 @@
     "name": "DanerdBot",
     "perf": {
       "rating": 1271,
-      "rd": 286,
+      "rd": 287,
       "games": 3,
       "prov": true
     },
@@ -814,13 +819,14 @@
     "name": "EdwardKillick",
     "perf": {
       "rating": 1507,
-      "rd": 82,
+      "rd": 83,
       "prog": -44,
       "games": 115
     },
     "rank_info": {
-      "rank": 16,
-      "peak_rank": 16,
+      "rank": 15,
+      "delta_rank": 1,
+      "peak_rank": 15,
       "peak_rating": 1507,
       "last_played": 1797974909
     }
@@ -897,7 +903,7 @@
     "name": "falconengine",
     "perf": {
       "rating": 2347,
-      "rd": 491,
+      "rd": 492,
       "games": 1,
       "prov": true
     },
@@ -915,8 +921,9 @@
       "games": 34
     },
     "rank_info": {
-      "rank": 14,
-      "peak_rank": 14,
+      "rank": 13,
+      "delta_rank": 1,
+      "peak_rank": 13,
       "peak_rating": 1762,
       "last_played": 1797954770
     }
@@ -1158,8 +1165,7 @@
       "games": 739
     },
     "rank_info": {
-      "rank": 12,
-      "peak_rank": 12,
+      "delta_rank": 12,
       "peak_rating": 1868,
       "last_played": 1797143126
     }
@@ -1481,11 +1487,10 @@
       "games": 72
     },
     "rank_info": {
-      "rank": 13,
-      "delta_rating": -15,
-      "delta_games": 1,
-      "peak_rank": 13,
-      "peak_rating": 1844,
+      "rank": 12,
+      "delta_rank": 1,
+      "peak_rank": 12,
+      "peak_rating": 1829,
       "last_played": 1798350301
     }
   },
@@ -1605,8 +1610,9 @@
       "games": 64
     },
     "rank_info": {
-      "rank": 15,
-      "peak_rank": 15,
+      "rank": 14,
+      "delta_rank": 1,
+      "peak_rank": 14,
       "peak_rating": 1589,
       "last_played": 1798328410
     }
@@ -1809,8 +1815,6 @@
       "prov": true
     },
     "rank_info": {
-      "delta_rating": 7,
-      "delta_games": 1,
       "peak_rating": 3086,
       "last_played": 1798350301
     }
@@ -1837,8 +1841,8 @@
       "games": 1223
     },
     "rank_info": {
-      "rank": 7,
-      "delta_rank": 1,
+      "rank": 8,
+      "delta_rank": -1,
       "peak_rank": 7,
       "peak_rating": 2191,
       "last_played": 1797257019
@@ -2028,8 +2032,9 @@
       "games": 129
     },
     "rank_info": {
-      "rank": 17,
-      "peak_rank": 17,
+      "rank": 16,
+      "delta_rank": 1,
+      "peak_rank": 16,
       "peak_rating": 1492,
       "last_played": 1798290140
     }
