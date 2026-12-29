@@ -15,14 +15,16 @@
   {
     "name": "aegis-chess-engine",
     "perf": {
-      "rating": 3276,
-      "rd": 214,
-      "games": 3,
+      "rating": 3283,
+      "rd": 211,
+      "games": 4,
       "prov": true
     },
     "rank_info": {
-      "peak_rating": 3276,
-      "last_played": 1798377376
+      "delta_rating": 7,
+      "delta_games": 1,
+      "peak_rating": 3283,
+      "last_played": 1798578736
     }
   },
   {
@@ -206,9 +208,7 @@
       "prov": true
     },
     "rank_info": {
-      "delta_rating": -13,
-      "delta_games": 1,
-      "peak_rating": 1408,
+      "peak_rating": 1395,
       "last_played": 1798547557
     }
   },
@@ -420,7 +420,7 @@
     "name": "CheckmateV2",
     "perf": {
       "rating": 2659,
-      "rd": 146,
+      "rd": 147,
       "prog": 103,
       "games": 13,
       "prov": true
@@ -541,7 +541,7 @@
     "name": "chiral_ebt",
     "perf": {
       "rating": 2449,
-      "rd": 84,
+      "rd": 85,
       "prog": -6,
       "games": 32
     },
@@ -553,31 +553,35 @@
   {
     "name": "chmod-bot",
     "perf": {
-      "rating": 2342,
-      "rd": 100,
-      "prog": 43,
-      "games": 56
+      "rating": 2374,
+      "rd": 97,
+      "prog": 76,
+      "games": 57
     },
     "rank_info": {
       "rank": 4,
+      "delta_rating": 32,
+      "delta_games": 1,
       "peak_rank": 4,
-      "peak_rating": 2342,
-      "last_played": 1798484426
+      "peak_rating": 2374,
+      "last_played": 1798578736
     }
   },
   {
     "name": "ChronicGambler",
     "perf": {
-      "rating": 2266,
-      "rd": 80,
-      "prog": -92,
-      "games": 40
+      "rating": 2251,
+      "rd": 78,
+      "prog": -91,
+      "games": 42
     },
     "rank_info": {
       "rank": 5,
+      "delta_rating": -15,
+      "delta_games": 2,
       "peak_rank": 5,
       "peak_rating": 2266,
-      "last_played": 1798484426
+      "last_played": 1798578736
     }
   },
   {
@@ -623,16 +627,18 @@
   {
     "name": "Cloudia-Chess",
     "perf": {
-      "rating": 2182,
-      "rd": 71,
-      "prog": -39,
-      "games": 77
+      "rating": 2165,
+      "rd": 69,
+      "prog": -27,
+      "games": 80
     },
     "rank_info": {
       "rank": 9,
+      "delta_rating": -17,
+      "delta_games": 3,
       "peak_rank": 9,
       "peak_rating": 2182,
-      "last_played": 1798484426
+      "last_played": 1798578736
     }
   },
   {
@@ -678,15 +684,17 @@
   {
     "name": "croco_bot",
     "perf": {
-      "rating": 1817,
-      "rd": 156,
-      "prog": -119,
-      "games": 14,
+      "rating": 1813,
+      "rd": 155,
+      "prog": -123,
+      "games": 15,
       "prov": true
     },
     "rank_info": {
+      "delta_rating": -4,
+      "delta_games": 1,
       "peak_rating": 1817,
-      "last_played": 1798052372
+      "last_played": 1798578736
     }
   },
   {
@@ -924,15 +932,12 @@
     "name": "GarboBot",
     "perf": {
       "rating": 1995,
-      "rd": 65,
+      "rd": 66,
       "prog": 46,
       "games": 759
     },
     "rank_info": {
       "rank": 11,
-      "delta_rank": 1,
-      "delta_rating": 13,
-      "delta_games": 1,
       "peak_rank": 11,
       "peak_rating": 1995,
       "last_played": 1798547557
@@ -1154,16 +1159,18 @@
   {
     "name": "Jibbby",
     "perf": {
-      "rating": 1867,
+      "rating": 1864,
       "rd": 91,
-      "prog": 44,
-      "games": 740
+      "prog": 20,
+      "games": 741
     },
     "rank_info": {
       "rank": 13,
+      "delta_rating": -3,
+      "delta_games": 1,
       "peak_rank": 13,
       "peak_rating": 1867,
-      "last_played": 1798397545
+      "last_played": 1798578736
     }
   },
   {
@@ -1176,10 +1183,8 @@
     },
     "rank_info": {
       "rank": 10,
-      "delta_rating": -6,
-      "delta_games": 1,
       "peak_rank": 10,
-      "peak_rating": 2064,
+      "peak_rating": 2058,
       "last_played": 1798547557
     }
   },
@@ -1239,14 +1244,16 @@
   {
     "name": "KestrelStrike",
     "perf": {
-      "rating": 2653,
-      "rd": 343,
-      "games": 3,
+      "rating": 2765,
+      "rd": 281,
+      "games": 4,
       "prov": true
     },
     "rank_info": {
-      "peak_rating": 2653,
-      "last_played": 1798484426
+      "delta_rating": 112,
+      "delta_games": 1,
+      "peak_rating": 2765,
+      "last_played": 1798578736
     }
   },
   {
@@ -1318,14 +1325,16 @@
   {
     "name": "LearnFish",
     "perf": {
-      "rating": 1852,
-      "rd": 185,
-      "games": 10,
+      "rating": 1845,
+      "rd": 181,
+      "games": 11,
       "prov": true
     },
     "rank_info": {
+      "delta_rating": -7,
+      "delta_games": 1,
       "peak_rating": 1852,
-      "last_played": 1798513045
+      "last_played": 1798578736
     }
   },
   {
@@ -1399,15 +1408,17 @@
   {
     "name": "maello_bot",
     "perf": {
-      "rating": 1910,
-      "rd": 143,
-      "prog": -82,
-      "games": 44,
+      "rating": 1904,
+      "rd": 141,
+      "prog": -77,
+      "games": 45,
       "prov": true
     },
     "rank_info": {
+      "delta_rating": -6,
+      "delta_games": 1,
       "peak_rating": 1910,
-      "last_played": 1798415599
+      "last_played": 1798578736
     }
   },
   {
@@ -1480,16 +1491,18 @@
   {
     "name": "maia3-79m_1000",
     "perf": {
-      "rating": 1829,
-      "rd": 71,
-      "prog": -61,
-      "games": 72
+      "rating": 1819,
+      "rd": 70,
+      "prog": -68,
+      "games": 73
     },
     "rank_info": {
       "rank": 14,
+      "delta_rating": -10,
+      "delta_games": 1,
       "peak_rank": 14,
       "peak_rating": 1829,
-      "last_played": 1798350301
+      "last_played": 1798578736
     }
   },
   {
@@ -1528,8 +1541,7 @@
     },
     "rank_info": {
       "rank": 12,
-      "delta_rank": -1,
-      "peak_rank": 11,
+      "peak_rank": 12,
       "peak_rating": 1985,
       "last_played": 1797715084
     }
@@ -1597,27 +1609,25 @@
       "prov": true
     },
     "rank_info": {
-      "delta_rating": -120,
-      "delta_games": 5,
-      "peak_rating": 1444,
+      "peak_rating": 1324,
       "last_played": 1798547557
     }
   },
   {
     "name": "maia3-79m_800",
     "perf": {
-      "rating": 1572,
-      "rd": 78,
-      "prog": -30,
-      "games": 66
+      "rating": 1555,
+      "rd": 76,
+      "prog": -36,
+      "games": 69
     },
     "rank_info": {
       "rank": 16,
       "delta_rating": -17,
-      "delta_games": 2,
+      "delta_games": 3,
       "peak_rank": 16,
-      "peak_rating": 1589,
-      "last_played": 1798547557
+      "peak_rating": 1572,
+      "last_played": 1798578736
     }
   },
   {
@@ -2041,16 +2051,18 @@
   {
     "name": "puisne",
     "perf": {
-      "rating": 1492,
+      "rating": 1487,
       "rd": 64,
-      "prog": -7,
-      "games": 129
+      "prog": -8,
+      "games": 130
     },
     "rank_info": {
       "rank": 18,
+      "delta_rating": -5,
+      "delta_games": 1,
       "peak_rank": 18,
       "peak_rating": 1492,
-      "last_played": 1798290140
+      "last_played": 1798578736
     }
   },
   {
@@ -2083,7 +2095,7 @@
     "name": "QueensGamBOT",
     "perf": {
       "rating": 1662,
-      "rd": 387,
+      "rd": 388,
       "games": 1,
       "prov": true
     },
@@ -2095,15 +2107,17 @@
   {
     "name": "RadianceEngine",
     "perf": {
-      "rating": 1978,
-      "rd": 113,
-      "prog": 96,
-      "games": 263,
+      "rating": 1967,
+      "rd": 112,
+      "prog": 60,
+      "games": 264,
       "prov": true
     },
     "rank_info": {
+      "delta_rating": -11,
+      "delta_games": 1,
       "peak_rating": 1978,
-      "last_played": 1798484426
+      "last_played": 1798578736
     }
   },
   {
@@ -2177,7 +2191,7 @@
     "name": "RavenEngine",
     "perf": {
       "rating": 2239,
-      "rd": 76,
+      "rd": 77,
       "prog": -34,
       "games": 131
     },
@@ -2389,7 +2403,7 @@
     "name": "StockfishLowDepth",
     "perf": {
       "rating": 2230,
-      "rd": 189,
+      "rd": 190,
       "games": 5,
       "prov": true
     },
@@ -2656,7 +2670,7 @@
     "name": "Virutor",
     "perf": {
       "rating": 1980,
-      "rd": 272,
+      "rd": 273,
       "prog": 82,
       "games": 87,
       "prov": true
@@ -2802,14 +2816,16 @@
   {
     "name": "zhugeliangbot",
     "perf": {
-      "rating": 1533,
-      "rd": 188,
-      "games": 9,
+      "rating": 1530,
+      "rd": 187,
+      "games": 10,
       "prov": true
     },
     "rank_info": {
+      "delta_rating": -3,
+      "delta_games": 1,
       "peak_rating": 1533,
-      "last_played": 1797954770
+      "last_played": 1798578736
     }
   },
   {
@@ -2835,10 +2851,8 @@
     },
     "rank_info": {
       "rank": 3,
-      "delta_rating": -20,
-      "delta_games": 2,
       "peak_rank": 3,
-      "peak_rating": 2544,
+      "peak_rating": 2524,
       "last_played": 1798547557
     }
   },
