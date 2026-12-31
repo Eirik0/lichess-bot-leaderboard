@@ -230,10 +230,8 @@
       "games": 406
     },
     "rank_info": {
-      "rank": 15,
-      "delta_rank": 1,
-      "delta_rating": 10,
-      "delta_games": 1,
+      "rank": 16,
+      "delta_rank": -1,
       "peak_rank": 15,
       "peak_rating": 1383,
       "last_played": 1798709148
@@ -334,18 +332,19 @@
   {
     "name": "chess_set_manager",
     "perf": {
-      "rating": 2246,
+      "rating": 2257,
       "rd": 46,
-      "prog": 27,
-      "games": 372
+      "prog": 37,
+      "games": 374
     },
     "rank_info": {
-      "rank": 8,
-      "delta_rating": 19,
+      "rank": 9,
+      "delta_rank": -1,
+      "delta_rating": 11,
       "delta_games": 2,
       "peak_rank": 8,
-      "peak_rating": 2246,
-      "last_played": 1798709148
+      "peak_rating": 2257,
+      "last_played": 1798739648
     }
   },
   {
@@ -458,12 +457,13 @@
     "name": "colinbot",
     "perf": {
       "rating": 2295,
-      "rd": 54,
+      "rd": 55,
       "prog": -14,
       "games": 674
     },
     "rank_info": {
-      "rank": 7,
+      "rank": 8,
+      "delta_rank": -1,
       "peak_rank": 7,
       "peak_rating": 2295,
       "last_played": 1798659077
@@ -601,16 +601,19 @@
   {
     "name": "FairyTailRegimeBot",
     "perf": {
-      "rating": 2090,
-      "rd": 47,
-      "prog": 31,
-      "games": 113
+      "rating": 2084,
+      "rd": 45,
+      "prog": -9,
+      "games": 131
     },
     "rank_info": {
-      "rank": 9,
+      "rank": 10,
+      "delta_rank": -1,
+      "delta_rating": -6,
+      "delta_games": 18,
       "peak_rank": 9,
       "peak_rating": 2090,
-      "last_played": 1798631581
+      "last_played": 1798739648
     }
   },
   {
@@ -766,9 +769,9 @@
       "games": 213
     },
     "rank_info": {
-      "rank": 16,
+      "rank": 17,
       "delta_rank": -1,
-      "peak_rank": 15,
+      "peak_rank": 16,
       "peak_rating": 1375,
       "last_played": 1798228215
     }
@@ -912,7 +915,8 @@
       "games": 70
     },
     "rank_info": {
-      "rank": 14,
+      "rank": 15,
+      "delta_rank": -1,
       "peak_rank": 14,
       "peak_rating": 1664,
       "last_played": 1798659077
@@ -1188,35 +1192,36 @@
   {
     "name": "MDBOT",
     "perf": {
-      "rating": 2457,
+      "rating": 2450,
       "rd": 45,
-      "prog": -9,
-      "games": 438
+      "prog": -20,
+      "games": 442
     },
     "rank_info": {
       "rank": 4,
-      "delta_rating": -17,
-      "delta_games": 3,
+      "delta_rating": -7,
+      "delta_games": 4,
       "peak_rank": 4,
-      "peak_rating": 2474,
-      "last_played": 1798709148
+      "peak_rating": 2457,
+      "last_played": 1798739648
     }
   },
   {
     "name": "MEGA-NOOB-BOT",
     "perf": {
-      "rating": 2070,
+      "rating": 2059,
       "rd": 45,
-      "prog": -12,
-      "games": 1163
+      "prog": -18,
+      "games": 1167
     },
     "rank_info": {
-      "rank": 10,
-      "delta_rating": -1,
-      "delta_games": 1,
+      "rank": 12,
+      "delta_rank": -2,
+      "delta_rating": -11,
+      "delta_games": 4,
       "peak_rank": 10,
-      "peak_rating": 2071,
-      "last_played": 1798709148
+      "peak_rating": 2070,
+      "last_played": 1798739648
     }
   },
   {
@@ -1276,16 +1281,18 @@
   {
     "name": "MrCoachBot",
     "perf": {
-      "rating": 2059,
-      "rd": 47,
-      "prog": -37,
-      "games": 118
+      "rating": 2072,
+      "rd": 45,
+      "prog": 9,
+      "games": 135
     },
     "rank_info": {
       "rank": 11,
+      "delta_rating": 13,
+      "delta_games": 17,
       "peak_rank": 11,
-      "peak_rating": 2059,
-      "last_played": 1798598505
+      "peak_rating": 2072,
+      "last_played": 1798739648
     }
   },
   {
@@ -1471,7 +1478,8 @@
       "games": 819
     },
     "rank_info": {
-      "rank": 12,
+      "rank": 13,
+      "delta_rank": -1,
       "peak_rank": 12,
       "peak_rating": 1954,
       "last_played": 1798484426
@@ -1506,16 +1514,34 @@
   {
     "name": "pawnrobot",
     "perf": {
-      "rating": 1268,
+      "rating": 1267,
       "rd": 73,
-      "prog": -15,
-      "games": 2453
+      "prog": -11,
+      "games": 2454
     },
     "rank_info": {
-      "rank": 17,
+      "rank": 18,
+      "delta_rank": -1,
+      "delta_rating": -1,
+      "delta_games": 1,
       "peak_rank": 17,
       "peak_rating": 1268,
-      "last_played": 1798547557
+      "last_played": 1798739648
+    }
+  },
+  {
+    "name": "PiFishBob",
+    "perf": {
+      "rating": 2351,
+      "rd": 100,
+      "prog": -31,
+      "games": 124
+    },
+    "rank_info": {
+      "rank": 7,
+      "peak_rank": 7,
+      "peak_rating": 2351,
+      "last_played": 1798739648
     }
   },
   {
@@ -1837,7 +1863,7 @@
     "name": "StockfishLowDepth",
     "perf": {
       "rating": 1817,
-      "rd": 98,
+      "rd": 99,
       "prog": 13,
       "games": 53
     },
@@ -2018,16 +2044,19 @@
   {
     "name": "To299d",
     "perf": {
-      "rating": 1831,
+      "rating": 1832,
       "rd": 58,
-      "prog": 29,
-      "games": 104
+      "prog": 23,
+      "games": 105
     },
     "rank_info": {
-      "rank": 13,
+      "rank": 14,
+      "delta_rank": -1,
+      "delta_rating": 1,
+      "delta_games": 1,
       "peak_rank": 13,
-      "peak_rating": 1831,
-      "last_played": 1798578736
+      "peak_rating": 1832,
+      "last_played": 1798739648
     }
   },
   {
